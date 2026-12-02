@@ -24,7 +24,7 @@ const Projects = () => {
       image:
         "/Portfolio/travel.jpg",
       technologies: ["React", "HTML", "Java Script", "Node.js", "MySQL", "AI"],
-      liveUrl: "https://fluffy-kitten-82457d.netlify.app/",
+      liveUrl: "https://sweet-stroopwafel-0adab3.netlify.app/",
       githubUrl: "https://github.com/nithyasai05/Smart-Safety-Tourism-App",
       featured: true,
     },
